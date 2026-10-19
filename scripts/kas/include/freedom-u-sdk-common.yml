@@ -7,7 +7,7 @@ repos:
 
   bitbake:
     url: https://git.openembedded.org/bitbake
-    commit: acfe02fa38b5da9e6a36c6cedcf91d4fcbefbfbd
+    commit: 6e260eb6ab1631607ea414d9ff8ede1155faa5d9
     layers:
       .: excluded
 
@@ -15,19 +15,19 @@ repos:
 
   openembedded-core:
     url: https://git.openembedded.org/openembedded-core
-    commit: 39d4d267906f8e18d44e1ba5da84acc4a5a85b61
+    commit: 16a03ed6c2db2fa1d7edac4f288a74958a00eb9f
     layers:
       meta:
 
   meta-sifive:
     url: https://github.com/sifive/meta-sifive.git
-    commit: f6128343f26d5e376a12da535a59f3be612eda05
+    commit: be35ae89f12fa44a329248b5751fc404be8d7c3c
     layers:
       .:
 
   meta-openembedded:
     url: https://git.openembedded.org/meta-openembedded
-    commit: a43f0d532c399458cae44ce66f3799a220fbb497
+    commit: c0fcd7cca3760ef24e087ac4a31b8f357cb204da
     layers:
       meta-filesystems:
       meta-gnome:
@@ -43,7 +43,7 @@ repos:
 
   meta-virtualization:
     url: https://git.yoctoproject.org/meta-virtualization
-    commit: 781735b97ae5013cacabbecd38e6da6b510cf3fb
+    commit: f27e2594ab43f4e596eb8e287e7e446ef4064810
     layers:
       .:
 
