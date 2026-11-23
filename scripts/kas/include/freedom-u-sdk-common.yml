@@ -21,7 +21,7 @@ repos:
 
   meta-sifive:
     url: https://github.com/sifive/meta-sifive.git
-    commit: 27ed0e387494860b9929e395368ab8dff5ae23d1
+    commit: e08fed85c4ed5c8e20f27bc5b0b2ecc1fafb764e
     layers:
       .:
 
