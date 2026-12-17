@@ -7,7 +7,7 @@ repos:
 
   bitbake:
     url: https://git.openembedded.org/bitbake
-    commit: 634f8dede6b9d71b5a6691499fd05a8678b46eae
+    commit: ee2e1cff02316d5b3a6af56cdf1c7ec15dff2d85
     layers:
       .: excluded
 
@@ -15,19 +15,19 @@ repos:
 
   openembedded-core:
     url: https://git.openembedded.org/openembedded-core
-    commit: 419c1b0f1ed0e3ce22b1022061f763d007883121
+    commit: da52530003a2467399bf7e15951692d2cf2c1206
     layers:
       meta:
 
   meta-sifive:
     url: https://github.com/sifive/meta-sifive.git
-    commit: e08fed85c4ed5c8e20f27bc5b0b2ecc1fafb764e
+    commit: garburn_wip
     layers:
       .:
 
   meta-openembedded:
     url: https://git.openembedded.org/meta-openembedded
-    commit: bb956bf8ff7a32f31deaa83e96880d10ab564d14
+    commit: 5b384f451619c842d8028debc4e1fad432bfa746
     layers:
       meta-filesystems:
       meta-gnome:
@@ -39,11 +39,11 @@ repos:
 
   meta-tensorflow-lite:
     url: https://github.com/NobuoTsukamoto/meta-tensorflow-lite.git
-    commit: 991ea123d7f31446739d587586cb0985262670e0
+    commit: c8ecaef0a95eb9e57dea7dad69b8b36a1ac8de60
 
   meta-virtualization:
     url: https://git.yoctoproject.org/meta-virtualization
-    commit: 7b0154418de3350fd23a0bd868742f2b570b24d3
+    commit: 6ca1126047ac0da92bb86667ec93b0df0c05879a
     layers:
       .:
 
