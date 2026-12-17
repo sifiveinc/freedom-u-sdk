@@ -1,0 +1,31 @@
+# Fetch and check out the pinned repositories without configuring a build:
+# kas checkout --skip setup_dir --skip setup_environ --skip write_bbconfig \
+#   freedom-u-sdk/scripts/kas/sync.yml
+
+header:
+  version: 14
+
+repos:
+  bitbake:
+    url: https://git.openembedded.org/bitbake
+    commit: ee2e1cff02316d5b3a6af56cdf1c7ec15dff2d85
+
+  openembedded-core:
+    url: https://git.openembedded.org/openembedded-core
+    commit: da52530003a2467399bf7e15951692d2cf2c1206
+
+  meta-openembedded:
+    url: https://git.openembedded.org/meta-openembedded
+    commit: 5b384f451619c842d8028debc4e1fad432bfa746
+
+  meta-sifive:
+    url: https://github.com/sifive/meta-sifive.git
+    branch: garburn_wip
+
+  meta-tensorflow-lite:
+    url: https://github.com/NobuoTsukamoto/meta-tensorflow-lite.git
+    commit: c8ecaef0a95eb9e57dea7dad69b8b36a1ac8de60
+
+  meta-virtualization:
+    url: https://git.yoctoproject.org/meta-virtualization
+    commit: 6ca1126047ac0da92bb86667ec93b0df0c05879a

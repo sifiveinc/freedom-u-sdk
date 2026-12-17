@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+printf '%s\n' 'Warning: This script is obsolete. Set TEMPLATECONF to the SDK template directory and source openembedded-core/oe-init-build-env directly.' >&2
+
 umask 022
 
 BDIR=${BDIR:-build}
